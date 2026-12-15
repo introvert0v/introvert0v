@@ -56,7 +56,7 @@
 
 **kood × Garage48** · Zhytomyr, Ukraine
 
-**Project:** Є кому (Someone Is There)
+**Project:** Є кому (Ye Komu)
 
 Co-developed a socially impactful digital solution
 as part of a hackathon team.
